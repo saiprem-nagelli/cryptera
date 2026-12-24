@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/Cryptocurrenceytracker-/static/css/main.25c4a3e7.css",
-    "main.js": "/Cryptocurrenceytracker-/static/js/main.bb727876.js",
-    "index.html": "/Cryptocurrenceytracker-/index.html",
-    "main.25c4a3e7.css.map": "/Cryptocurrenceytracker-/static/css/main.25c4a3e7.css.map",
-    "main.bb727876.js.map": "/Cryptocurrenceytracker-/static/js/main.bb727876.js.map"
+    "main.css": "/cryptera/static/css/main.25c4a3e7.css",
+    "main.js": "/cryptera/static/js/main.f8902617.js",
+    "index.html": "/cryptera/index.html",
+    "main.25c4a3e7.css.map": "/cryptera/static/css/main.25c4a3e7.css.map",
+    "main.f8902617.js.map": "/cryptera/static/js/main.f8902617.js.map"
   },
   "entrypoints": [
     "static/css/main.25c4a3e7.css",
-    "static/js/main.bb727876.js"
+    "static/js/main.f8902617.js"
   ]
 }
