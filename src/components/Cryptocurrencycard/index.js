@@ -2,22 +2,12 @@ import './index.css'
 
 const Cryptocurrencycard = props => {
   const {currencyItem} = props
-
-  const {
-    currencyName,
-    usdValue,
-    euroValue,
-    currencyLogo,
-  } = currencyItem
+  const {currencyName, usdValue, euroValue, currencyLogo} = currencyItem
 
   return (
     <li className="table-row">
       <div className="coin-type">
-        <img
-          src={currencyLogo}
-          alt={currencyName}
-          className="logo"
-        />
+        <img src={currencyLogo} alt={currencyName} className="logo" />
         <p>{currencyName}</p>
       </div>
 
