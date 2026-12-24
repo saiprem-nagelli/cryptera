@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Cryptocurrenceytracker-/static/css/main.25c4a3e7.css",
+    "main.js": "/Cryptocurrenceytracker-/static/js/main.bb727876.js",
+    "index.html": "/Cryptocurrenceytracker-/index.html",
+    "main.25c4a3e7.css.map": "/Cryptocurrenceytracker-/static/css/main.25c4a3e7.css.map",
+    "main.bb727876.js.map": "/Cryptocurrenceytracker-/static/js/main.bb727876.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.25c4a3e7.css",
+    "static/js/main.bb727876.js"
+  ]
+}
